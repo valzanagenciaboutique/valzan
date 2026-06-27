@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Valzan - Agência Boutique. Estratégia e comunicação para marcas que querem crescer com autenticidade. Gestão de redes sociais e calendário de conteúdo.">
+    <meta name="keywords" content="agência, marketing, redes sociais, conteúdo, estratégia, boutique">
+    <meta name="author" content="Valzan Agência Boutique">
+    <meta property="og:title" content="Valzan - Agência Boutique">
+    <meta property="og:description" content="Estratégia e comunicação para marcas boutique que querem crescer com autenticidade">
+    <meta property="og:type" content="website">
+    
+    <title>Valzan - Agência Boutique | Estratégia e Comunicação</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --verde: #2c4536;
+            --dourado: #D4AF37;
+            --branco: #FFFFFF;
+            --preto: #1a1a1a;
+            --cinza-claro: #F9F9F9;
+            --cinza-texto: #555;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            color: var(--preto);
+            background-color: var(--branco);
+            line-height: 1.6;
+        }
+        
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--verde) 0%, #1a2621 100%);
+            color: var(--branco);
+            padding: 100px 20px;
+            text-align: center;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            max-width: 700px;
+            line-height: 1.8;
+        }
+        
+        .accent-gold {
+            color: var(--dourado);
+        }
+        
+        /* CONTAINER */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* SEÇÃO DE PROJETOS */
+        .projetos {
+            padding: 80px 20px;
+            background: var(--branco);
+        }
+        
+        .projeto-section {
+            margin-bottom: 80px;
+        }
+        
+        .projeto-header {
+            margin-bottom: 50px;
+        }
+        
+        .projeto-emoji {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        
+        .projeto-titulo {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--verde);
+            margin-bottom: 20px;
+        }
+        
+        .projeto-desc {
+            font-size: 18px;
+            color: var(--cinza-texto);
+            line-height: 1.8;
+            max-width: 800px;
+            margin-bottom: 20px;
+        }
+        
+        /* GRID DE PACOTES */
+        .pacotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .pacote-card {
+            background: var(--branco);
+            border: 2px solid #E8D4A8;
+            border-radius: 12px;
+            padding: 40px 30px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .pacote-card:hover {
+            border-color: var(--verde);
+            box-shadow: 0 8px 24px rgba(44, 69, 54, 0.15);
+            transform: translateY(-6px);
+        }
+        
+        .pacote-badge {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        
+        .pacote-nome {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--verde);
+            margin-bottom: 25px;
+        }
+        
+        .pacote-items {
+            flex-grow: 1;
+            margin-bottom: 30px;
+        }
+        
+        .pacote-item {
+            font-size: 15px;
+            color: var(--preto);
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        .pacote-item:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--verde);
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        /* BOTÕES */
+        .cta-button {
+            background: var(--verde);
+            color: var(--branco);
+            padding: 16px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            transition: all 0.3s ease;
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(44, 69, 54, 0.2);
+        }
+        
+        .cta-button:hover {
+            background: #1a2621;
+            transform: scale(1.02);
+            box-shadow: 0 6px 16px rgba(44, 69, 54, 0.3);
+        }
+        
+        .cta-button:active {
+            transform: scale(0.98);
+        }
+        
+        /* PROJETO SIMPLES */
+        .projeto-simples {
+            background: var(--cinza-claro);
+            border-radius: 12px;
+            padding: 60px 40px;
+            text-align: center;
+            border-left: 5px solid var(--dourado);
+            margin-top: 50px;
+        }
+        
+        .projeto-simples-emoji {
+            font-size: 48px;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+        
+        .projeto-simples-items {
+            display: inline-block;
+            text-align: left;
+            margin-bottom: 35px;
+        }
+        
+        .projeto-simples-item {
+            font-size: 16px;
+            color: var(--preto);
+            margin-bottom: 14px;
+            padding-left: 28px;
+            position: relative;
+        }
+        
+        .projeto-simples-item:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--verde);
+            font-weight: bold;
+            font-size: 20px;
+        }
+        
+        /* DIVISOR */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+            margin: 80px 0;
+            opacity: 0.5;
+        }
+        
+        /* FOOTER */
+        .footer {
+            background: var(--verde);
+            color: var(--branco);
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .footer-text {
+            font-size: 16px;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .footer a {
+            color: var(--dourado);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        
+        .footer a:hover {
+            color: #E8D4A8;
+        }
+        
+        .footer-credit {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 20px;
+                min-height: auto;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            
+            .projeto-titulo {
+                font-size: 28px;
+            }
+            
+            .projeto-desc {
+                font-size: 16px;
+            }
+            
+            .pacotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .pacote-card {
+                padding: 30px 20px;
+            }
+            
+            .projeto-simples {
+                padding: 40px 20px;
+                border-left: none;
+                border-top: 5px solid var(--dourado);
+            }
+            
+            .projetos {
+                padding: 60px 20px;
+            }
+            
+            .projeto-section {
+                margin-bottom: 60px;
+            }
+            
+            .footer {
+                padding: 40px 20px;
+            }
+        }
+        
+        /* ACESSIBILIDADE */
+        a:focus, button:focus {
+            outline: 2px solid var(--dourado);
+            outline-offset: 2px;
+        }
+        
+        /* OTIMIZAÇÕES */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* IMPRESSÃO */
+        @media print {
+            .cta-button {
+                border: 1px solid var(--verde);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <header class="hero" role="banner">
+        <div class="container">
+            <h1>Valzan</h1>
+            <p>Estratégia e comunicação para marcas <span class="accent-gold">boutique</span> que querem crescer com autenticidade</p>
+        </div>
+    </header>
+    
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="projetos">
+        <div class="container">
+            
+            <!-- PROJETO 1 -->
+            <section class="projeto-section">
+                <div class="projeto-header">
+                    <div class="projeto-emoji">💚</div>
+                    <h2 class="projeto-titulo">Gestão de redes sociais</h2>
+                    <p class="projeto-desc">Para quem deseja delegar a comunicação sem perder a essência da marca. Você ganha mais tempo para focar no negócio, enquanto nossa equipe cuida da sua presença digital.</p>
+                </div>
+                
+                <div class="pacotes-grid">
+                    <!-- PACOTE START -->
+                    <div class="pacote-card">
+                        <div class="pacote-badge">🌿</div>
+                        <h3 class="pacote-nome">Pacote Start</h3>
+                        <div class="pacote-items">
+                            <div class="pacote-item">Anamnese da Marca</div>
+                            <div class="pacote-item">1 Reunião Mensal</div>
+                            <div class="pacote-item">1 Planejamento mensal</div>
+                            <div class="pacote-item">8 posts mensais</div>
+                            <div class="pacote-item">4 posts carrossel</div>
+                            <div class="pacote-item">4 posts estáticos</div>
+                            <div class="pacote-item">Suporte via WhatsApp</div>
+                        </div>
+                        <a href="https://form.respondi.app/gg2yccm4" class="cta-button">Fale Conosco</a>
+                    </div>
+                    
+                    <!-- PACOTE PLUS -->
+                    <div class="pacote-card">
+                        <div class="pacote-badge">⭐</div>
+                        <h3 class="pacote-nome">Pacote Plus</h3>
+                        <div class="pacote-items">
+                            <div class="pacote-item">Anamnese da Marca</div>
+                            <div class="pacote-item">1 Reunião Mensal</div>
+                            <div class="pacote-item">1 Planejamento mensal</div>
+                            <div class="pacote-item">12 conteúdos estratégicos</div>
+                            <div class="pacote-item">4 carrosséis</div>
+                            <div class="pacote-item">4 posts estáticos</div>
+                            <div class="pacote-item">4 roteiros de vídeo</div>
+                            <div class="pacote-item">4 edições de vídeo</div>
+                            <div class="pacote-item">Suporte via WhatsApp</div>
+                            <div class="pacote-item">Agendamento de Posts</div>
+                        </div>
+                        <a href="https://form.respondi.app/gg2yccm4" class="cta-button">Fale Conosco</a>
+                    </div>
+                    
+                    <!-- PACOTE PRIME -->
+                    <div class="pacote-card">
+                        <div class="pacote-badge">👑</div>
+                        <h3 class="pacote-nome">Pacote Prime</h3>
+                        <div class="pacote-items">
+                            <div class="pacote-item">Anamnese da Marca</div>
+                            <div class="pacote-item">1 Reunião Mensal</div>
+                            <div class="pacote-item">1 Planejamento mensal</div>
+                            <div class="pacote-item">12 conteúdos estratégicos</div>
+                            <div class="pacote-item">4 carrosséis</div>
+                            <div class="pacote-item">4 posts estáticos</div>
+                            <div class="pacote-item">4 roteiros de vídeo</div>
+                            <div class="pacote-item">Captação de Vídeos</div>
+                            <div class="pacote-item">4 edições de vídeo</div>
+                            <div class="pacote-item">Suporte via WhatsApp</div>
+                            <div class="pacote-item">Agendamento de Posts</div>
+                        </div>
+                        <a href="https://form.respondi.app/gg2yccm4" class="cta-button">Fale Conosco</a>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="divider"></div>
+            
+            <!-- PROJETO 2 -->
+            <section class="projeto-section">
+                <div class="projeto-header">
+                    <div class="projeto-emoji">💚</div>
+                    <h2 class="projeto-titulo">Calendário de conteúdo</h2>
+                    <p class="projeto-desc">Nós pensamos. Você executa. Ideal para quem quer produzir internamente, mas precisa de uma direção estratégica clara.</p>
+                </div>
+                
+                <div class="projeto-simples">
+                    <div class="projeto-simples-emoji">📲</div>
+                    <div class="projeto-simples-items">
+                        <div class="projeto-simples-item">Planejamento mensal</div>
+                        <div class="projeto-simples-item">Temas estratégicos</div>
+                        <div class="projeto-simples-item">Objetivos dos conteúdos</div>
+                        <div class="projeto-simples-item">Ideias de vídeos</div>
+                        <div class="projeto-simples-item">Estratégia de comunicação</div>
+                    </div>
+                    <a href="https://form.respondi.app/gg2yccm4" class="cta-button" style="max-width: 320px; margin: 0 auto;">Fale Conosco</a>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <p class="footer-text">
+                <strong>Pronto para transformar sua marca?</strong>
+            </p>
+            <p class="footer-text">
+                <a href="https://form.respondi.app/gg2yccm4">Agende uma conversa agora</a>
+            </p>
+            <div class="footer-credit">
+                Valzan Agência Boutique © 2024 — Estratégia e comunicação boutique
+            </div>
+        </div>
+    </footer>
+    
+    <!-- TRACKING (opcional - remova se não usar) -->
+    <script>
+        // Analytics ou tracking scripts aqui (Google Analytics, etc)
+        // Exemplo: 
+        // window.dataLayer = window.dataLayer || [];
+    </script>
+</body>
+</html>
